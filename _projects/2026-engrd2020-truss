@@ -6,14 +6,9 @@ description: Portfolio Problem
 
 As part of a class assignment, I created an efficient truss design.
 
-![Truss design, page 1](/portfolio/assets/IMG_7471.jpg)
-
-![Truss design, page 2](/portfolio/assets/IMG_7472.jpg)
-
-![Truss design, page 3](/portfolio/assets/IMG_7473.jpg)
-
-![Truss design, page 4](/portfolio/assets/IMG_7474.jpg)
-
-![Truss design, page 5](/portfolio/assets/IMG_7475.jpg)
-
-![Truss design, page 6](/portfolio/assets/IMG_7476.jpg)
+<img src="/portfolio/assets/IMG_7471.jpg" alt="Truss design, page 1">
+<img src="/portfolio/assets/IMG_7472.jpg" alt="Truss design, page 2">
+<img src="/portfolio/assets/IMG_7473.jpg" alt="Truss design, page 3">
+<img src="/portfolio/assets/IMG_7474.jpg" alt="Truss design, page 4">
+<img src="/portfolio/assets/IMG_7475.jpg" alt="Truss design, page 5">
+<img src="/portfolio/assets/IMG_7476.jpg" alt="Truss design, page 6">
