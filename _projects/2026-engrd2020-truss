@@ -2,20 +2,18 @@
 layout: project
 title: ENGRD 2020 Portfolio Truss Problem
 description: Portfolio Problem
-image: /assets/images/1796793386496-ec590e00-e3f9-4903-90f1-68d9777db4ed_1.jpg
-imagealt: Truss design, page 1
 ---
 
 As part of a class assignment, I created an efficient truss design.
 
-<img src="{{ '/assets/images/1796793386496-ec590e00-e3f9-4903-90f1-68d9777db4ed_1.jpg' | relative_url }}" alt="Truss design, page 1">
+![Truss design, page 1](/portfolio/assets/IMG_7471.jpg)
 
-<img src="{{ '/assets/images/1796793386496-ec590e00-e3f9-4903-90f1-68d9777db4ed_2.jpg' | relative_url }}" alt="Truss design, page 2">
+![Truss design, page 2](/portfolio/assets/IMG_7472.jpg)
 
-<img src="{{ '/assets/images/1796793386496-ec590e00-e3f9-4903-90f1-68d9777db4ed_3.jpg' | relative_url }}" alt="Truss design, page 3">
+![Truss design, page 3](/portfolio/assets/IMG_7473.jpg)
 
-<img src="{{ '/assets/images/1796793386496-ec590e00-e3f9-4903-90f1-68d9777db4ed_4.jpg' | relative_url }}" alt="Truss design, page 4">
+![Truss design, page 4](/portfolio/assets/IMG_7474.jpg)
 
-<img src="{{ '/assets/images/1796793386496-ec590e00-e3f9-4903-90f1-68d9777db4ed_5.jpg' | relative_url }}" alt="Truss design, page 5">
+![Truss design, page 5](/portfolio/assets/IMG_7475.jpg)
 
-<img src="{{ '/assets/images/1796793386496-ec590e00-e3f9-4903-90f1-68d9777db4ed_6.jpg' | relative_url }}" alt="Truss design, page 6">
+![Truss design, page 6](/portfolio/assets/IMG_7476.jpg)
