@@ -3,8 +3,15 @@ layout: project
 title: ENGRD 2020 Portfolio Truss Problem
 description: Portfolio Problem
 ---
-
-As part of a class assignment, I created an efficient truss design.
+---
+As part of a class assignment, I created an efficient truss design. 
+My proposed truss is made of structural steel, and every beam has the same square cross-sectional area. 
+The required area was calculate through finding the internal tensile or compressive forces within each truss member, and then relating that force to the required factor of safety and yield stress of structural steel. 
+Once the cross-sectional area was determined, I calculated the weight using the density and volume of the proposed truss design. 
+The weight was then factored into the previous force calculations and related to the factor of safety to make sure the design still passed. 
+I then used the virtual work method to determine the individual deflection of each truss member, and added them all up to find the total deflection.
+I found that the total deflection was less than the maximum, meaning my design passes.
+---
 
 <img src="/portfolio/assets/IMG_7471.jpg" alt="Truss design, page 1">
 <img src="/portfolio/assets/IMG_7472.jpg" alt="Truss design, page 2">
